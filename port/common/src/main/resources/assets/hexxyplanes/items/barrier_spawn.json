@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "hexxyplanes:block/barrier_spawn_model"
+  }
+}

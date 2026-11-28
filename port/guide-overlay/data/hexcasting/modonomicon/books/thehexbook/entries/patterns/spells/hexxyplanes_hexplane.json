@@ -1,0 +1,147 @@
+{
+  "category": "hexcasting:patterns/spells",
+  "condition": {
+    "advancement": "hexcasting:enlightenment",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "hexxyplanes:barrier_spawn"
+  },
+  "id": "hexcasting:patterns/spells/hexxyplanes_hexplane",
+  "name": "hexxyplanes.book.patterns.spells.hexplane",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.hexxyplanes.patterns.spells.hexplane.0.text",
+      "title": "guide.hexxyplanes.patterns.spells.hexplane.0.title",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "text": "guide.hexxyplanes.patterns.spells.hexplane.1.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexxyplanes:get_plane",
+      "op_id": "hexxyplanes:get_plane",
+      "output": "guide.hexxyplanes.patterns.spells.hexplane.2.output",
+      "text": "guide.hexxyplanes.patterns.spells.hexplane.2.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexxyplanes:plane_pos",
+      "input": "guide.hexxyplanes.patterns.spells.hexplane.3.input",
+      "op_id": "hexxyplanes:plane_pos",
+      "output": "guide.hexxyplanes.patterns.spells.hexplane.3.output",
+      "text": "guide.hexxyplanes.patterns.spells.hexplane.3.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexxyplanes:plane_exit",
+      "input": "guide.hexxyplanes.patterns.spells.hexplane.4.input",
+      "op_id": "hexxyplanes:plane_exit",
+      "text": "guide.hexxyplanes.patterns.spells.hexplane.4.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_5",
+      "text": "guide.hexxyplanes.patterns.spells.hexplane.5.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexxyplanes:plane_banish",
+      "input": "guide.hexxyplanes.patterns.spells.hexplane.6.input",
+      "op_id": "hexxyplanes:plane_banish",
+      "text": "guide.hexxyplanes.patterns.spells.hexplane.6.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_7",
+      "text": "guide.hexxyplanes.patterns.spells.hexplane.7.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexxyplanes:enter_plane",
+      "input": "guide.hexxyplanes.patterns.spells.hexplane.8.input",
+      "op_id": "hexxyplanes:enter_plane",
+      "text": "guide.hexxyplanes.patterns.spells.hexplane.8.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_9",
+      "text": "guide.hexxyplanes.patterns.spells.hexplane.9.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexxyplanes:exit_reveal",
+      "op_id": "hexxyplanes:exit_reveal",
+      "text": "guide.hexxyplanes.patterns.spells.hexplane.10.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 0,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

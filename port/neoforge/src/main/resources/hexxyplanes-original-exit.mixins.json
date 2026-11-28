@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "package": "io.github.real_septicake.hexxyplanes.neoforge.mixin",
+  "mixins": ["OriginalExitPlayer"],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

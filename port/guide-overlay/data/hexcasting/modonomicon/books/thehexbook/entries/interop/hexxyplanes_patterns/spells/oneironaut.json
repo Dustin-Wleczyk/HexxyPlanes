@@ -1,0 +1,36 @@
+{
+  "category": "hexcasting:interop",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "mod:oneironaut",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": true,
+  "icon": {
+    "id": "minecraft:purple_concrete_powder"
+  },
+  "id": "hexcasting:interop/hexxyplanes_patterns/spells/oneironaut",
+  "load_condition": {
+    "mod_id": "oneironaut",
+    "type": "modonomicon:mod_loaded"
+  },
+  "name": "hexxyplanes.book.interop.oneironaut",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "mod:oneironaut",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexxyplanes:exit_deconstruct",
+      "op_id": "hexxyplanes:exit_deconstruct",
+      "output": "guide.hexxyplanes.patterns.spells.oneironaut.0.output",
+      "text": "guide.hexxyplanes.patterns.spells.oneironaut.0.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 0,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

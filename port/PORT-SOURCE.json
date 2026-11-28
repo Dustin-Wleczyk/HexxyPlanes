@@ -1,0 +1,17 @@
+{
+  "upstream": "https://github.com/Real-Septicake/HexxyPlanes.git",
+  "pinned_revision": "3ab84a9f6435e98640e28abf5799ae935fdd4c5e",
+  "original_notice_files": {
+    "LICENSE": "485c969da50ef0445bebbc523b71164560233f844172a42b71586fd668aa5379"
+  },
+  "target": {
+    "minecraft": "26.3",
+    "neoforge": "26.3.0.98",
+    "java": 25
+  },
+  "reference_rc3_jar": "hexxyplanes-0.2.3+26.3.1.dev.sha256-fb51211336c1.jar",
+  "reference_rc3_sha256": "fb51211336c178fb28686fdccdc3dc7fb87f9f1d0f071b3ae2927e511346a35e",
+  "upstream_author_attribution": "Real-Septicake (2025)",
+  "locked_input_manifest": "dependency-lock.json",
+  "additional_packaged_notices": []
+}

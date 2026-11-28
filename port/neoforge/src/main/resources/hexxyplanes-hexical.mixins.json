@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "io.github.real_septicake.hexxyplanes.neoforge.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": ["GBlinkMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

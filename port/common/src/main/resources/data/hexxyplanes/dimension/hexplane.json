@@ -1,0 +1,16 @@
+{
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "minecraft:the_void",
+      "layers": [
+        {
+          "block": "hexxyplanes:barrier",
+          "height": 16
+        }
+      ],
+      "structure_overrides": []
+    }
+  },
+  "type": "hexxyplanes:hexplane"
+}
