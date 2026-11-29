@@ -1,5 +1,8 @@
 package org.hexcasting.addons.acceptance;
 
+import java.util.Objects;
+import at.petrak.hexcasting.common.casting.PatternRegistryManifest;
+import at.petrak.hexcasting.api.mod.HexTags;
 import at.petrak.hexcasting.api.HexAPI;
 import at.petrak.hexcasting.api.HexRegistries;
 import at.petrak.hexcasting.api.casting.ActionRegistryEntry;
@@ -129,7 +132,11 @@ public final class HexxyPlanesAcceptance {
     private static TreeList<Iota> cast(Probe player, String action, boolean success, Iota... args) {
         var world = player.level();
         var registry = (Registry<ActionRegistryEntry>) BuiltInRegistries.REGISTRY.getValue(HexRegistries.ACTION.identifier());
-        var pattern = new PatternIota(registry.getValue(Identifier.fromNamespaceAndPath("hexxyplanes", action)).prototype());
+        var entry = registry.get(Identifier.fromNamespaceAndPath("hexxyplanes", action)).orElseThrow();
+        var drawing = entry.is(HexTags.Actions.PER_WORLD_PATTERN)
+                ? Objects.requireNonNull(PatternRegistryManifest.getCanonicalStrokesPerWorld(entry.key(), world.getServer().overworld()))
+                : entry.value().prototype();
+        var pattern = new PatternIota(drawing);
         var image = new CastingImage(TreeList.from(List.of(args)), 0, TreeList.empty(), false, false, 0, Map.of());
         var vm = new CastingVM(image, new StaffCastEnv(player, InteractionHand.MAIN_HAND));
         var resolution = vm.queueExecuteAndWrapIota(pattern, world).getResolutionType();
