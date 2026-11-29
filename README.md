@@ -1,6 +1,6 @@
 # HexxyPlanes for NeoForge 26.3
 
-**Unofficial port for Minecraft 26.3, NeoForge 26.3.0.98 and Java 25.** All credit for the original project goes to its original owners, authors and credited contributors. [Original project](https://github.com/Real-Septicake/HexxyPlanes) · [Pinned source and original notices](https://github.com/Real-Septicake/HexxyPlanes/tree/3ab84a9f6435e98640e28abf5799ae935fdd4c5e)
+**Unofficial port for Minecraft 26.3, NeoForge 26.3.0.98 through 26.3.0.102 and Java 25.** All credit for the original project goes to its original owners, authors and credited contributors. [Original project](https://github.com/Real-Septicake/HexxyPlanes) · [Pinned source and original notices](https://github.com/Real-Septicake/HexxyPlanes/tree/3ab84a9f6435e98640e28abf5799ae935fdd4c5e)
 
 Please do not open pull requests on this fork. Send proposed changes for the original project to its maintainers under their contribution rules. Report problems specific to the NeoForge 26.3 port in this fork’s issue tracker when enabled. See the original material below for its authors, artist, translation, and contributor credits and relative asset links. Recorded attribution: Real-Septicake (2025)
 
@@ -15,7 +15,7 @@ cd port
 ./gradlew "-PhexLocalMaven=${HEXPORT_MAVEN:?Set HEXPORT_MAVEN to the extracted maven directory}" :jar
 ```
 
-In Windows PowerShell, run `cd port` followed by `.\gradlew.bat "-PhexLocalMaven=$env:HEXPORT_MAVEN" :jar`. The gameplay JAR appears in `port/build/libs/` relative to the repository root. Copy that JAR and its required mods into a fresh NeoForge 26.3.0.98 profile’s `mods/` directory.
+In Windows PowerShell, run `cd port` followed by `.\gradlew.bat "-PhexLocalMaven=$env:HEXPORT_MAVEN" :jar`. The gameplay JAR appears in `port/build/libs/` relative to the repository root. Copy that JAR and its required mods into a fresh NeoForge 26.3.0.98 through 26.3.0.102 profile’s `mods/` directory.
 
 ### Required runtime dependencies
 
@@ -28,11 +28,11 @@ Oneironaut `[0,)`, Hexical `[2.0.0+26.3.1]`
 
 ### Pinned local build and verification inputs
 
-- `at.petrak.hexcasting:hexcasting:1.0.0-dev.551b2deca384` (pinned-base)
+- `at.petrak.hexcasting:hexcasting:1.0.0+26.3.r34.e4eb6b46ee9b` (pinned-base)
 - `maven.modrinth:geckolib:5.5.7` (hexxyplanes-runtime)
-- `org.hexcasting.addons.fixture:hexal:0.3.1+26.3.1.sha256-4b28bcf1368030bc346324e34eea278f697d66ccd5cc9b406665cf9284085b41` (hexxyplanes-runtime)
-- `org.hexcasting.addons.fixture:moreiotas:0.1.2+26.3.1.sha256-52003067f183ad87db2809d83c93c907884a0f52da301186330be7ccd622e7ef` (hexxyplanes-runtime)
-- `org.hexcasting.addons.fixture:oneironaut:0.5.0+26.3.1.sha256-097c3bd43d5fc0f54cae6d2d1954ec3d00bda7084dfd7550fcd2543d9a4c3c72` (hexxyplanes-runtime)
+- `org.hexcasting.addons.fixture:hexal:0.3.1+26.3.1.r34.568681200796` (hexxyplanes-runtime)
+- `org.hexcasting.addons.fixture:moreiotas:0.1.2+26.3.1.r34.b22010d34be5` (hexxyplanes-runtime)
+- `org.hexcasting.addons.fixture:oneironaut:0.5.0+26.3.1.r34.039b42cef855` (hexxyplanes-runtime)
 
 ## Notices
 
@@ -51,3 +51,7 @@ A small personal dimension, perfect for all your secret keeping needs
 In order to use Oneironaut with this mod you must use the most recent version present in the [Hexxy4 modpack repo](https://github.com/ChloeTax/hexxy4/blob/main/mods/oneironaut-fabric-1.20.1-0.5.0.jar), or the version present on this [repo](https://github.com/Real-Septicake/HexxyPlanes/blob/main/libs/oneironaut-fabric-1.20.1-0.5.0-ad811dc.jar) (direct links to Oneironaut JAR files). The file downloaded by the current version of the PackWiz file as of 12/22/2025 _will not work_.
 
 ### Issues pertaining to a `NoClassDefFoundError` will not be handled unless you show that you have gotten the most recent version from either of the linked locations.
+
+## Build inputs from public sources
+
+To prepare the locked dependencies from public sources, use the [Hex Casting bootstrap](https://github.com/Dustin-Wleczyk/HexMod/blob/neoforge-26.3/port/README.md#build-from-source) with this port and its producer checkouts. Pass its Maven directory to the documented wrapper command.

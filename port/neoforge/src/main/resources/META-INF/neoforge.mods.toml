@@ -12,7 +12,7 @@ description="Personal hexplanes and planar travel for Hex Casting."
 [[dependencies.hexxyplanes]]
 modId="neoforge"
 type="required"
-versionRange="[26.3.0.98]"
+versionRange="[26.3.0.98,26.3.0.102]"
 ordering="NONE"
 side="BOTH"
 
