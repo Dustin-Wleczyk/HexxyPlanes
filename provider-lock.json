@@ -1,8 +1,8 @@
 [
   {
-    "coordinate": "org.hexcasting.addons.fixture:oneironaut:0.5.0+26.3.1.r34.039b42cef855",
-    "path": "org/hexcasting/addons/fixture/oneironaut/0.5.0+26.3.1.r34.039b42cef855/oneironaut-0.5.0+26.3.1.r34.039b42cef855.jar",
-    "sha256": "039b42cef855ce39763fd30a3a4c81ef501c2f9982926ae410ddc8e9a94c4985",
+    "coordinate": "org.hexcasting.addons.fixture:oneironaut:0.5.0+26.3.1.r35.2256a15c2907",
+    "path": "org/hexcasting/addons/fixture/oneironaut/0.5.0+26.3.1.r35.2256a15c2907/oneironaut-0.5.0+26.3.1.r35.2256a15c2907.jar",
+    "sha256": "2256a15c2907b3f22f5d665f39f82540b03ba33442cd3d55f5aecc9d3bc82298",
     "scope": "hexxyplanes-runtime",
     "runtimeName": "oneironaut-0.5.0+26.3.1.jar",
     "runtimeFlag": "hexxyplanes.oneironautAcceptance"

@@ -1,3 +1,6 @@
 {
-  "parent": "hexxyplanes:block/barrier_model"
+  "model": {
+    "type": "minecraft:model",
+    "model": "hexxyplanes:block/barrier_model"
+  }
 }

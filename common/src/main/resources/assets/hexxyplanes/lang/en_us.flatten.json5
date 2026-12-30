@@ -1,4 +1,6 @@
 {
+  "block.hexxyplanes.barrier": "Hexplane Barrier",
+  "block.hexxyplanes.barrier_spawn": "Hexplane Spawn Barrier",
   hexxyplanes: {
     book: {
       interop: {
